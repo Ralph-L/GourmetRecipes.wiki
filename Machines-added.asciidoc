@@ -1,0 +1,8 @@
+Mixing Bowl
+
+- I - 
+C   C
+C C C
+
+I = Iron ingot
+C = Cobblestone
