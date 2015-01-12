@@ -1,0 +1,16 @@
+Chocolate:
+
+C S C
+S C S
+C S C
+
+C = cocoa, S = sugar
+
+Meringues:
+
+- - -
+S S S
+E E E
+
+S = sugar
+E = Egg
