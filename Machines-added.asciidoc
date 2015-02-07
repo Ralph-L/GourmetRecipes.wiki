@@ -1,8 +1,15 @@
-Mixing Bowl
+<h4>Mixing Bowl</h4>
 
-- I - 
-C   C
-C C C
+- I -<br>
+C   C<br>
+C C C<br>
 
 I = Iron ingot
 C = Cobblestone
+
+Creates a machine which mixes ingredients for baking
+
+To do:
+
+Make this a renderable machine
+Make this accept hoppers
