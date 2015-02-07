@@ -14,3 +14,10 @@ Knowing nothing as I do about development, there has been a lot of trial and err
 11. Messy part b: open Eclipse, change all references from src/com/whatever to $modid/com/whatever
 
 Wow,  wonder if I got that right or even if I had to go through all this at all.
+
+Every now and then, on local machine, open git
+cd $projectdir
+git add .
+git commit (don't forget to type i to insert for comment)
+pit push
+
